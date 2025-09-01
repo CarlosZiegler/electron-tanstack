@@ -19,7 +19,9 @@ export default defineConfig({
     plugins: [
       tanstackRouter({
         autoCodeSplitting: true,
-        routeToken: 'layout'
+        routeToken: 'layout',
+        generatedRouteTree: 'src/renderer/src/routeTree.gen.ts',
+        routesDirectory: 'src/renderer/src/routes'
       }),
       tailwindcss(),
       react()
